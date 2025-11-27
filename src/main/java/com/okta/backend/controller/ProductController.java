@@ -22,7 +22,7 @@ import com.okta.backend.repository.CategoryRepository;
 import com.okta.backend.repository.ProductRepository;
 
 @RestController
-@RequestMapping("/api/product")
+@RequestMapping("/api/products")
 @CrossOrigin(origins = "*")
 public class ProductController {
 

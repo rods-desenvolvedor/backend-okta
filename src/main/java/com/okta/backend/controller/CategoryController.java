@@ -16,7 +16,7 @@ import com.okta.backend.repository.CategoryRepository;
 import com.okta.backend.entity.Category;
 
 @RestController
-@RequestMapping("/api/category")
+@RequestMapping("/api/categories")
 @CrossOrigin(origins = "*")
 public class CategoryController {
 
