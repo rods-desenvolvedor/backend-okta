@@ -87,6 +87,8 @@ public class ProductController {
         existing.setGender(updated.getGender());
         existing.setStockQuantity(updated.getStockQuantity());
         existing.setActive(updated.getActive());
+        existing.setImageUrl(updated.getImageUrl());
+
 
         if (updated.getCategory() != null && updated.getCategory().getId() != null) {
             Category category = categoryRepository.findById(updated.getCategory().getId())
